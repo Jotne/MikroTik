@@ -87,6 +87,7 @@
         <option name="charting.axisTitleX.visibility">collapsed</option>
         <option name="charting.axisTitleY.visibility">collapsed</option>
         <option name="charting.chart">area</option>
+        <option name="charting.chart.nullValueMode">connect</option>
         <option name="charting.legend.placement">none</option>
         <option name="height">600</option>
         <option name="refresh.display">progressbar</option>
