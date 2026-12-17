@@ -2,14 +2,8 @@
 access = read : [ * ], write : [ admin ]
 export = system
 
-[views]
-export = none
-
-[lookups]
-export = none
-
-[savedsearches]
-export = none
-
 [transforms]
 export = system
+
+[views]
+export = none
